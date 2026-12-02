@@ -1,0 +1,7 @@
+git status — check status of git  
+git add . — add to track all files 
+git commit -m "what changed" — save to git history with message 
+git push origin <branch> — push changes to github <branch> is main 
+git branch — check branches
+git branch <branch_name> - create branch
+git checkout <branch_name> - go to branch
